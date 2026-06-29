@@ -1,0 +1,8 @@
+KontoID,NazivKonta,Razred,TipKonta,IsBalanceSheet
+7600,Prihodki od prodaje,7,Prihodek,False
+4000,Stroški materiala (COGS),4,Strošek,False
+4100,Stroški dela,4,Strošek,False
+4320,Strošek amortizacije,4,Strošek,False
+1200,Terjatve do kupcev,1,Sredstvo,True
+2200,Obveznosti do dobaviteljev,2,Obveznost,True
+3000,Zaloge,3,Sredstvo,True
